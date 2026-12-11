@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- 告诉浏览器这是一个 HTML5 页面 -->
+<html lang="zh-CN">
+<head>
+  <!-- 头部：不放可见内容，放页面配置 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一个网页</title>
+
+  <!-- 内联 CSS：控制页面长什么样 -->
+  <style>
+    body {
+      font-family: "Microsoft YaHei", sans-serif;
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+      line-height: 1.8;
+    }
+    h1 { color: #2563eb; }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    a { color: #2563eb; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body id="top">
+
+  <!-- 页面可见内容都写在 body 里 -->
+
+  <!-- h1 是最大标题，h2~h6 依次变小 -->
+  <h1>你好，这是我的第一个网页 👋</h1>
+
+  <!-- p 是一个段落 -->
+  <p>这个页面用最基础的 HTML 写成，下面每一块都标了注释，方便对照理解标签的作用。</p>
+
+  <div class="card">
+    <!-- h2 二级标题 -->
+    <h2>我学会的标签</h2>
+
+    <!-- ul 无序列表，li 是每一条 -->
+    <ul>
+      <li><strong>h1~h6</strong>：标题</li>
+      <li><strong>p</strong>：段落文字</li>
+      <li><strong>a</strong>：超链接</li>
+      <li><strong>ul / li</strong>：列表</li>
+      <li><strong>div</strong>：一个内容区块</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>一个超链接</h2>
+    <!-- a 标签：href 写跳转地址；这里用 #top 跳回页面顶部（页内锚点），点得动也不会跳到外部网站 -->
+    <p>点这里可以 <a href="#top">回到页面顶部</a>。</p>
+    <p style="color:#666;font-size:14px;">外链写法是 href="https://网址"，例如 href="https://www.baidu.com"；当前内嵌环境打不开外部站点，所以示例先用页内锚点。</p>
+  </div>
+
+  <!-- 页脚小字 -->
+  <p><em>—— HTML 负责结构，CSS 负责样式，JavaScript 负责交互。</em></p>
+
+</body>
+</html>
